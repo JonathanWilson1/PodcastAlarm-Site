@@ -1,18 +1,23 @@
 ---
 layout: post
-title: "Best Podcasts for Anxiety & Stress (2026)"
+title: "Best Podcasts for Anxiety & Stress (Updated December 2026)"
 categories: Podcast
 featured-image: "/images/blog/charts/best-podcasts-for-anxiety-stress-relief/collage-banner.jpg"
 featured-image-alt: "Podcasts for anxiety and stress relief"
-description: "Ten Percent Happier, The Anxiety Coaches Podcast, Tara Brach and 7 more of the best podcasts for anxiety and stress relief in 2026."
+description: "Ten Percent Happier, The Anxiety Coaches Podcast, Tara Brach and 7 more of the best podcasts for anxiety and stress relief this December 2026."
 permalink: /blog/best-podcasts-for-anxiety-stress-relief
 author: "Jonathan Wilson"
 authorImage: "/images/blog/me.png"
+date-modified: 2026-12-01
 ---
 
 <p>Anxiety doesn't always announce itself. Sometimes it's a tight chest on a Sunday evening, sometimes it's a 3am thought spiral that won't quit. These ten podcasts won't replace professional help, but they're genuinely useful companions — run by therapists, meditation teachers and people who've lived through it themselves. All are actively releasing episodes in 2026.</p>
 
 {% include callToActionRow.html %}
+
+<h3>What's new this December 2026</h3>
+<p>Ten Percent Happier with Dan Harris continues to release three episodes per week following its 2025 independence — it remains the most consistent evidence-backed mindfulness podcast around, and a natural first stop for anyone managing stress or anxiety.</p>
+<br>
 
 <br>
 
