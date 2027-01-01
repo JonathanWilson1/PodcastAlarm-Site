@@ -1,10 +1,11 @@
 ---
 layout: post
-title: "Best Philosophy Podcasts (2026)"
+title: "Best Philosophy Podcasts (Updated January 2027)"
 categories: Podcast
 featured-image: "/images/blog/charts/best-philosophy-podcasts/collage-banner.jpg"
 featured-image-alt: "Philosophy podcasts collection"
-description: "Philosophize This!, Very Bad Wizards, Philosophy Bites and 7 more — the best philosophy podcasts to sharpen your thinking in 2026."
+description: "Philosophize This!, Very Bad Wizards, Philosophy Bites and 7 more of the best philosophy podcasts to sharpen your thinking in January 2027."
+date-modified: "2027-01-01"
 permalink: /blog/best-philosophy-podcasts
 author: "Jonathan Wilson"
 authorImage: "/images/blog/me.png"
@@ -13,6 +14,10 @@ authorImage: "/images/blog/me.png"
 <p>Philosophy podcasts are some of the best listening you can find. Whether you want a rigorous walkthrough of Kant or a lively argument about free will over drinks, these ten shows deliver. Here are the best philosophy podcasts worth your time right now.</p>
 
 {% include callToActionRow.html %}
+
+<h3>What's new this January 2027</h3>
+<p>Philosophy rewards revisiting, so the shows on this list still make a good fresh-start reading list for the new year.</p>
+<br>
 
 <br>
 
