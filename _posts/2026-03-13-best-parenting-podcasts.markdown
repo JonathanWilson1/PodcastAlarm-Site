@@ -5,7 +5,7 @@ categories: Podcast
 featured-image: "/images/blog/charts/best-parenting-podcasts/collage-banner.jpg"
 featured-image-alt: "Parenting podcasts collection"
 description: "Good Inside, Parenting Hell, ParentData and 7 more of the best parenting podcasts, refreshed for January 2027. Practical advice, real laughs."
-date-modified: 2027-01-01
+date-modified: "2027-01-01"
 permalink: /blog/best-parenting-podcasts
 author: "Jonathan Wilson"
 authorImage: "/images/blog/me.png"
@@ -16,7 +16,7 @@ authorImage: "/images/blog/me.png"
 {% include callToActionRow.html %}
 
 <h3>What's new this January 2027</h3>
-<p>Every show on this list is still releasing new episodes, so it's a solid place to start the new year with parenting advice that holds up.</p>
+<p>Parenting advice ages well, so this list is a practical starting point for the new year; check each show's feed for its latest episodes.</p>
 <br>
 
 <br>

@@ -5,7 +5,7 @@ categories: Podcast
 featured-image: "/images/blog/charts/best-philosophy-podcasts/collage-banner.jpg"
 featured-image-alt: "Philosophy podcasts collection"
 description: "Philosophize This!, Very Bad Wizards, Philosophy Bites and 7 more of the best philosophy podcasts to sharpen your thinking in January 2027."
-date-modified: 2027-01-01
+date-modified: "2027-01-01"
 permalink: /blog/best-philosophy-podcasts
 author: "Jonathan Wilson"
 authorImage: "/images/blog/me.png"
@@ -16,7 +16,7 @@ authorImage: "/images/blog/me.png"
 {% include callToActionRow.html %}
 
 <h3>What's new this January 2027</h3>
-<p>Philosophy rewards revisiting, so the shows on this list still hold up as a fresh-start reading list for the new year.</p>
+<p>Philosophy rewards revisiting, so the shows on this list still make a good fresh-start reading list for the new year.</p>
 <br>
 
 <br>

@@ -5,7 +5,7 @@ categories: Podcast
 featured-image: "/images/blog/charts/best-podcasts-for-anxiety-stress-relief/collage-banner.jpg"
 featured-image-alt: "Podcasts for anxiety and stress relief"
 description: "Ten Percent Happier, The Anxiety Coaches Podcast, Tara Brach and 7 more of the best podcasts for anxiety and stress relief in January 2027."
-date-modified: 2027-01-01
+date-modified: "2027-01-01"
 permalink: /blog/best-podcasts-for-anxiety-stress-relief
 author: "Jonathan Wilson"
 authorImage: "/images/blog/me.png"
@@ -16,7 +16,7 @@ authorImage: "/images/blog/me.png"
 {% include callToActionRow.html %}
 
 <h3>What's new this January 2027</h3>
-<p>New year, same need for calm: the shows on this list are still releasing episodes and remain dependable companions for stressful stretches.</p>
+<p>A new year is a natural time to build calmer habits, and the shows on this list remain useful companions; check each feed for its latest episodes.</p>
 <br>
 
 <br>
