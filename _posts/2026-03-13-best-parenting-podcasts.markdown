@@ -11,7 +11,7 @@ author: "Jonathan Wilson"
 authorImage: "/images/blog/me.png"
 ---
 
-<p>Parenting is the hardest job nobody trained you for, and sometimes a good podcast is the closest thing to a manual. These ten shows cover everything from toddler meltdowns to teenage independence — all actively releasing new episodes and hosted by people who actually know what they're talking about.</p>
+<p>Parenting is the hardest job nobody trained you for, and sometimes a good podcast is the closest thing to a manual. These ten shows cover everything from toddler meltdowns to teenage independence — all hosted by people who actually know what they're talking about.</p>
 
 {% include callToActionRow.html %}
 

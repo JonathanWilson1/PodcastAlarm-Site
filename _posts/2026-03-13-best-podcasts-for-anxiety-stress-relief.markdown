@@ -11,7 +11,7 @@ author: "Jonathan Wilson"
 authorImage: "/images/blog/me.png"
 ---
 
-<p>Anxiety doesn't always announce itself. Sometimes it's a tight chest on a Sunday evening, sometimes it's a 3am thought spiral that won't quit. These ten podcasts won't replace professional help, but they're genuinely useful companions — run by therapists, meditation teachers and people who've lived through it themselves. All are actively releasing episodes in 2026.</p>
+<p>Anxiety doesn't always announce itself. Sometimes it's a tight chest on a Sunday evening, sometimes it's a 3am thought spiral that won't quit. These ten podcasts won't replace professional help, but they're genuinely useful companions — run by therapists, meditation teachers and people who've lived through it themselves.</p>
 
 {% include callToActionRow.html %}
 
